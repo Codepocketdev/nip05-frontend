@@ -18,7 +18,7 @@ const NIP05Service = () => {
   const [copied, setCopied] = useState(false);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
 
-  const API_URL = '/api';
+  const API_URL = import.meta.env.VITE_API_URL || '/api';
 
   // Mouse tracking for effects
   useEffect(() => {
